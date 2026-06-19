@@ -1,0 +1,24 @@
+# Node modules and build files
+frontend/node_modules/
+frontend/build/
+frontend/.DS_Store
+
+# Python and virtual environments
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.pytest_cache/
+
+# Environment variables
+backend/.env
+frontend/.env
+
+# Database
+backend/instance/nova.db
+backend/instance/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
